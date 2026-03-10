@@ -1,10 +1,10 @@
-<h2>Ecommerce.com</h2>
+<h2>Ecommerce.in</h2>
 
 <h2>Resources</h2>
 
 <p><a href="https://supersimple.dev/projects/ecommerce">Ecommerce Project</a></p>
 
-<code>website</code>: https://ecommercedotcom.vercel.app
+<code>website</code>: https://ecommercedotin.vercel.app
 
 # React + Vite
 

@@ -5,7 +5,7 @@ import './HomePage.css';
 export function HomePage() {
   return (
     <>
-      <title>Ecommerce.com</title>
+      <title>Ecommerce.in</title>
 
       <Header />
       
@@ -30,7 +30,7 @@ export function HomePage() {
             </div>
 
             <div className="product-price">
-              $10.90
+              ₹966.18
             </div>
 
             <div className="product-quantity-container">
@@ -79,7 +79,7 @@ export function HomePage() {
             </div>
 
             <div className="product-price">
-              $20.95
+              ₹1857.02
             </div>
 
             <div className="product-quantity-container">
@@ -128,7 +128,7 @@ export function HomePage() {
             </div>
 
             <div className="product-price">
-              $7.99
+              ₹708.24
             </div>
 
             <div className="product-quantity-container">
